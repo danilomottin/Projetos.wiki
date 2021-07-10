@@ -1,4 +1,4 @@
-# Bem vindo ao Pintando o Sete!
+((*# Bem vindo ao Pintando o Sete!*))
 
 Para iniciar, selecione uma das escolas abaixo:
 
